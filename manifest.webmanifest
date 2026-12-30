@@ -1,0 +1,30 @@
+{
+ "name": "Muddy Boots",
+ "short_name": "Muddy Boots",
+ "description": "From Sunday league to the World Cup. One life in football.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#6fbcdb",
+ "theme_color": "#0f6e6e",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
